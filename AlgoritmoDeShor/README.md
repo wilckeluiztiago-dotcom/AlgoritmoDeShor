@@ -1,6 +1,6 @@
 # Algoritmo de Shor em Python
 
-Este projeto implementa o Algoritmo de Shor para fatoração de números inteiros utilizando computação quântica simulada. O código é escrito em Python utilizando a biblioteca **Qiskit** e está totalmente documentado em português.
+Este projeto implementa o Algoritmo de Shor para fatoração de números inteiros utilizando computação quântica simulada. O código é escrito em Python utilizando a biblioteca **Qiskit** 
 
 **Autor:** Luiz Tiago Wilcke
 
